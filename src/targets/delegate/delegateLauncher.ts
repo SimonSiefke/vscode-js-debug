@@ -153,6 +153,7 @@ export class DelegateLauncher implements ILauncher {
    * @inheritdoc
    */
   public dispose() {
+    this.onTerminatedEmitter.dispose();
     this.terminate();
   }
 }
